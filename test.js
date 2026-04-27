@@ -10,7 +10,7 @@ function emptyBoard() {
 }
 
 const piece = {
-  shape: [[1, 1, 1, 1]],
+  shape: [[1], [1], [1], [1]],
   position: { x: 9, y: 0 },
   color: "#FFD700",
 };
@@ -21,6 +21,6 @@ rotateClockwise(piece, (shape, position) => {
 
 assert.deepEqual(
   piece.shape,
-  [[1, 1, 1, 1]],
+  [[1], [1], [1], [1]],
   "rotation that would extend beyond the right wall must be rejected",
 );
