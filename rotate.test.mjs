@@ -10,10 +10,10 @@ function emptyBoard(rows = 20, columns = 10) {
 
 test('clockwise rotation is rejected when the rotated shape would leave the board', () => {
   const board = emptyBoard();
-  const originalShape = [[1, 1, 1, 1]];
+  const originalShape = [[1], [1], [1], [1]];
   const piece = {
     shape: originalShape,
-    position: { x: 7, y: 0 },
+    position: { x: 8, y: 0 },
   };
 
   rotateClockwise(
